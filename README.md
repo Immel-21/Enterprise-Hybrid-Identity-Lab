@@ -63,7 +63,7 @@ To enable dual-state identity management (simultaneous on-premises Group Policy 
 To enforce strong identity verification without requiring premium licensing, **Security Defaults** were enabled across the Entra tenant to mandate Multi-Factor Authentication (MFA) and block legacy authentication protocols.
 
 1. **Tenant Hardening:** Activated **Security Defaults** under *Entra ID -> Overview -> Properties*.
-2. **MFA Enrollment:** Simulated an external login from an untrusted device using synced user `jdoe@eugehimmelgmail678.onmicrosoft.com`, triggering mandatory **Microsoft Authenticator** registration.
+2. **MFA Enrollment:** Simulated an external login from an untrusted device using synced user `Admin@mata14120gmail.onmicrosoft.com`, triggering mandatory **Microsoft Authenticator** registration.
 3. **Sign-In Log Auditing:** Audited the authentication event in the Entra *Sign-in logs* blade to verify token issuance and MFA enforcement.
 
 ![Setup](Images/05-mfa-signin-logs.PNG)
@@ -73,8 +73,8 @@ To enforce strong identity verification without requiring premium licensing, **S
 ### Phase 5: Identity Governance (RBAC & Least Privilege)
 To uphold the **Principle of Least Privilege**, administrative duties were delegated using built-in Entra Role-Based Access Control (RBAC) rather than granting full Global Administrator rights to support staff.
 
-1. **Tiered Admin Provisioning:** Created a dedicated cloud technician account (`helpdesk@eugehimmelgmail678.onmicrosoft.com`) and assigned the scoped **Helpdesk Administrator** role.
-2. **Privilege Boundary Testing:** Verified that the Helpdesk account can reset passwords for standard synced users (`John Doe`), while administrative actions (password resets, deletions, and role changes) remain strictly blocked/grayed out on privileged Global Administrator accounts.
+1. **Tiered Admin Provisioning:** Created a dedicated cloud technician account (`Helpdesk@mata14120gmail.onmicrosoft.com`) and assigned the scoped **Helpdesk Administrator** role.
+2. **Privilege Boundary Testing:** Verified that the Helpdesk account can reset passwords for standard synced users (`Ginette`), while administrative actions (password resets, deletions, and role changes) remain strictly blocked/grayed out on privileged Global Administrator accounts (`Admin`) .
 
 ![Setup](Images/06-rbac-role-assignment.PNG)
 
