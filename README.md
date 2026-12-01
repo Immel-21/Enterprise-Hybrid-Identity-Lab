@@ -9,3 +9,4 @@ Building on a multi-subnet Hyper-V network topology, this lab implements routabl
 
 ## Architecture Overview
 
+![Design](images/image01-Virtual-switchespng.png)
