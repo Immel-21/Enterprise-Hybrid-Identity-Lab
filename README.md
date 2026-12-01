@@ -55,7 +55,7 @@ To enable dual-state identity management (simultaneous on-premises Group Policy 
 2. **Device Object Sync:** Moved `Client01` into the synced `Hybrid-Objects-sync` OU so its computer object synchronized to Entra ID prior to device registration.
 3. **Scheduled Task Execution:** Triggered the `Automatic-Device-Join` Windows scheduled task on `Client01` to complete cloud registration.
 
-![Design](Images/images04.2-hybrid-join-status.PNG)
+![Setup](Images/images04.2-hybrid-join-status.PNG)
 
 ---
 
@@ -76,9 +76,10 @@ To uphold the **Principle of Least Privilege**, administrative duties were deleg
 1. **Tiered Admin Provisioning:** Created a dedicated cloud technician account (`helpdesk@eugehimmelgmail678.onmicrosoft.com`) and assigned the scoped **Helpdesk Administrator** role.
 2. **Privilege Boundary Testing:** Verified that the Helpdesk account can reset passwords for standard synced users (`John Doe`), while administrative actions (password resets, deletions, and role changes) remain strictly blocked/grayed out on privileged Global Administrator accounts.
 
-![Setup]()
+![Setup](Images/06-rbac-role-assignment.PNG)
 
-![Setup]()
+
+![Setup](Images/07-least-privilege-verification.PNG)
 ---
 
 ## Verification & Diagnostics
