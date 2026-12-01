@@ -70,6 +70,17 @@ To enforce strong identity verification without requiring premium licensing, **S
 
 ---
 
+### Phase 5: Identity Governance (RBAC & Least Privilege)
+To uphold the **Principle of Least Privilege**, administrative duties were delegated using built-in Entra Role-Based Access Control (RBAC) rather than granting full Global Administrator rights to support staff.
+
+1. **Tiered Admin Provisioning:** Created a dedicated cloud technician account (`helpdesk@eugehimmelgmail678.onmicrosoft.com`) and assigned the scoped **Helpdesk Administrator** role.
+2. **Privilege Boundary Testing:** Verified that the Helpdesk account can reset passwords for standard synced users (`John Doe`), while administrative actions (password resets, deletions, and role changes) remain strictly blocked/grayed out on privileged Global Administrator accounts.
+
+![Setup]()
+
+![Setup]()
+---
+
 ## Verification & Diagnostics
 
 ### Endpoint Join State Verification (`dsregcmd /status`)
