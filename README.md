@@ -41,11 +41,9 @@ Because `.local` domains are non-routable on the public internet, an alternative
 2. **OU Filtering:** Scoped synchronization strictly to the `Hybrid-Users` OU to prevent unnecessary system or service accounts from syncing to the cloud.
 3. **Scheduler Verification:** Verified active background synchronization cycles using PowerShell (`Get-ADSyncScheduler` and `Start-ADSyncSyncCycle -PolicyType Delta`).
 
-> **[PLACE SCREENSHOT HERE: Microsoft Entra Connect configuration complete screen]**
-> *Filename recommendation: `images/02-entra-connect-complete.png`*
+![Setup](Images/images02-entra-connect-complete.PNG)
 
-> **[PLACE SCREENSHOT HERE: Entra Admin Center 'All users' blade showing synced local AD users with 'On-premises sync enabled: Yes']**
-> *Filename recommendation: `images/03-entra-synced-users.png`*
+![Setup](Images/images03-entra-synced-users.PNG)
 
 ---
 
