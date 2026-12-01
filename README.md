@@ -9,4 +9,4 @@ Building on a multi-subnet Hyper-V network topology, this lab implements routabl
 
 ## Architecture Overview
 
-![Design](images/Hybrid Entra Network Architecture.png)
+![Design](Images/Hybrid Entra Network Architecture.png)
