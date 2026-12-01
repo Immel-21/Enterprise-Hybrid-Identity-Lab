@@ -30,8 +30,7 @@ Because `.local` domains are non-routable on the public internet, an alternative
 2. **Active Directory Domains and Trusts:** Added the `.onmicrosoft.com` domain as an Alternative UPN Suffix on `DC01`.
 3. **Hybrid OU Structure:** Created a dedicated `Hybrid-Users` Organizational Unit (OU) to isolate synced objects and configured test user accounts to use the routable UPN suffix.
 
-> **[PLACE SCREENSHOT HERE: Active Directory Domains and Trusts showing the added Alternative UPN Suffix]**
-> *Filename recommendation: `images/01-upn-suffix.png`*
+![Setup](Images/images01-upn-suffix.PNG)
 
 ---
 
