@@ -59,6 +59,18 @@ To enable dual-state identity management (simultaneous on-premises Group Policy 
 
 ---
 
+### Phase 4: Zero-Trust Baseline (Security Defaults & MFA Auditing)
+To enforce strong identity verification without requiring premium licensing, **Security Defaults** were enabled across the Entra tenant to mandate Multi-Factor Authentication (MFA) and block legacy authentication protocols.
+
+1. **Tenant Hardening:** Activated **Security Defaults** under *Entra ID -> Overview -> Properties*.
+2. **MFA Enrollment:** Simulated an external login from an untrusted device using synced user `jdoe@eugehimmelgmail678.onmicrosoft.com`, triggering mandatory **Microsoft Authenticator** registration.
+3. **Sign-In Log Auditing:** Audited the authentication event in the Entra *Sign-in logs* blade to verify token issuance and MFA enforcement.
+
+> **[PLACE SCREENSHOT HERE: Microsoft Authenticator prompt or Sign-in logs 'Authentication Details' tab proving MFA enforcement]**
+> *Filename recommendation: `images/05-mfa-signin-logs.png`*
+
+---
+
 ## Verification & Diagnostics
 
 ### Endpoint Join State Verification (`dsregcmd /status`)
