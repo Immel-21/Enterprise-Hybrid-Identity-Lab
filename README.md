@@ -66,8 +66,7 @@ To enforce strong identity verification without requiring premium licensing, **S
 2. **MFA Enrollment:** Simulated an external login from an untrusted device using synced user `jdoe@eugehimmelgmail678.onmicrosoft.com`, triggering mandatory **Microsoft Authenticator** registration.
 3. **Sign-In Log Auditing:** Audited the authentication event in the Entra *Sign-in logs* blade to verify token issuance and MFA enforcement.
 
-> **[PLACE SCREENSHOT HERE: Microsoft Authenticator prompt or Sign-in logs 'Authentication Details' tab proving MFA enforcement]**
-> *Filename recommendation: `images/05-mfa-signin-logs.png`*
+![Setup](Images/05-mfa-signin-logs.PNG)
 
 ---
 
