@@ -43,6 +43,7 @@ Because `.local` domains are non-routable on the public internet, an alternative
 
 ![Setup](Images/images02-entra-connect-complete.PNG)
 
+
 ![Setup](Images/images03-entra-synced-users.PNG)
 
 ---
@@ -54,8 +55,7 @@ To enable dual-state identity management (simultaneous on-premises Group Policy 
 2. **Device Object Sync:** Moved `Client01` into the synced `Hybrid-Users` OU so its computer object synchronized to Entra ID prior to device registration.
 3. **Scheduled Task Execution:** Triggered the `Automatic-Device-Join` Windows scheduled task on `Client01` to complete cloud registration.
 
-> **[PLACE SCREENSHOT HERE: Microsoft Entra Admin Center 'All devices' blade showing Client01 with Join Type 'Microsoft Entra hybrid joined' and a valid Registered timestamp]**
-> *Filename recommendation: `images/04-entra-hybrid-devices.png`*
+![Design](Images/images04.2-hybrid-join-status.PNG)
 
 ---
 
@@ -68,8 +68,7 @@ Running `dsregcmd /status` from an elevated Command Prompt on `Client01` confirm
 * **`DomainJoined : YES`** (Device remains joined to `LAB-TEST` on-premises AD)
 * **`AD Connectivity & DRS Discovery Tests : PASS`**
 
-> **[PLACE SCREENSHOT HERE: Command Prompt on Client01 showing 'dsregcmd /status' output with AzureAdJoined: YES and DomainJoined: YES]**
-> *Filename recommendation: `images/05-dsregcmd-status.png`*
+![Design](Images/images04.1-hybrid-join-status.PNG)
 
 ---
 
