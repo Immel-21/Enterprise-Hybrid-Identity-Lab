@@ -52,7 +52,7 @@ Because `.local` domains are non-routable on the public internet, an alternative
 To enable dual-state identity management (simultaneous on-premises Group Policy and cloud registration), **Hybrid Microsoft Entra Join** was configured across the forest.
 
 1. **Service Connection Point (SCP):** Configured the SCP in Active Directory via the Entra Connect *Configure device options* wizard, pointing domain-joined devices to the Microsoft Entra tenant.
-2. **Device Object Sync:** Moved `Client01` into the synced `Hybrid-Users` OU so its computer object synchronized to Entra ID prior to device registration.
+2. **Device Object Sync:** Moved `Client01` into the synced `Hybrid-Objects-sync` OU so its computer object synchronized to Entra ID prior to device registration.
 3. **Scheduled Task Execution:** Triggered the `Automatic-Device-Join` Windows scheduled task on `Client01` to complete cloud registration.
 
 ![Design](Images/images04.2-hybrid-join-status.PNG)
@@ -74,4 +74,4 @@ Running `dsregcmd /status` from an elevated Command Prompt on `Client01` confirm
 
 ## Key Troubleshooting Takeaways
 * **Sync-Join Timing (`error_missing_device`):** During initial registration, `Client01` returned HTTP 400 (`The device object by the given id is not found`). Moving the computer object into the synced OU and running a manual Delta Sync resolved the dependency and allowed registration to complete.
-* **Unmanaged Device Status:** In the Entra portal overview, `Client01` appears under *Unmanaged devices* because Mobile Device Management (Microsoft Intune) is not assigned—confirming that cloud identity registration is active independently of MDM enrollment.
+* **Unmanaged Device Status:** In the Entra portal overview, `Client01` appears under *Unmanaged devices* because Mobile Device Management (Microsoft Intune) is not assigned, confirming that cloud identity registration is active independently of MDM enrollment.
